@@ -12,10 +12,10 @@ export default function Home() {
       <Navbar />
       <Hero />
       
-      <Partners />
       <ValueProp />
       <SuccessStories />
       <CTA />
+      <Partners />
       <Footer />
     </main>
   )
