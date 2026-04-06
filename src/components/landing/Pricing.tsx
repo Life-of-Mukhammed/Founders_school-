@@ -1,8 +1,7 @@
 
 "use client"
 
-import { useState } from "react"
-import { motion, AnimatePresence } from "framer-motion"
+import { motion } from "framer-motion"
 import { Check, ShieldCheck, Zap, Crown, ArrowRight } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
@@ -10,8 +9,8 @@ import { cn } from "@/lib/utils"
 const plans = [
   {
     name: "Free",
-    monthlyPrice: "0",
-    yearlyPrice: "0",
+    price: "0",
+    period: "Month",
     description: "Boshlang'ich xavfsizlik xizmati",
     features: [
       "Basic security alerts",
@@ -25,8 +24,8 @@ const plans = [
   },
   {
     name: "Monthly",
-    monthlyPrice: "100,000",
-    yearlyPrice: "80,000",
+    price: "100,000",
+    period: "Month",
     description: "To'liq himoya va tezkor javob",
     features: [
       "24/7 patrol monitoring",
@@ -41,8 +40,8 @@ const plans = [
   },
   {
     name: "Yearly",
-    monthlyPrice: "1,000,000",
-    yearlyPrice: "833,333",
+    price: "1,000,000",
+    period: "Year",
     description: "Maksimal xavfsizlik va VIP xizmat",
     features: [
       "Everything in Monthly",
@@ -59,8 +58,6 @@ const plans = [
 ]
 
 export function Pricing() {
-  const [isYearly, setIsYearly] = useState(false)
-
   return (
     <section id="pricing" className="py-24 relative overflow-hidden bg-white dark:bg-slate-950">
       {/* Background Decorative Elements */}
@@ -87,21 +84,6 @@ export function Pricing() {
           >
             Choose the plan that fits your needs
           </motion.p>
-
-          {/* Pricing Toggle */}
-          <div className="flex items-center justify-center gap-4 pt-4">
-            <span className={cn("text-sm font-bold uppercase tracking-widest transition-colors", !isYearly ? "text-primary" : "text-slate-400")}>Monthly</span>
-            <button 
-              onClick={() => setIsYearly(!isYearly)}
-              className="relative w-16 h-8 rounded-full bg-slate-200 dark:bg-slate-800 p-1 transition-colors"
-            >
-              <motion.div 
-                animate={{ x: isYearly ? 32 : 0 }}
-                className="w-6 h-6 rounded-full bg-primary shadow-lg"
-              />
-            </button>
-            <span className={cn("text-sm font-bold uppercase tracking-widest transition-colors", isYearly ? "text-primary" : "text-slate-400")}>Yearly</span>
-          </div>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
@@ -136,11 +118,11 @@ export function Pricing() {
                   <h3 className="text-2xl font-black uppercase tracking-tight mb-2">{plan.name}</h3>
                   <div className="flex items-baseline gap-1">
                     <span className="text-4xl font-black">
-                      {isYearly ? plan.yearlyPrice : plan.monthlyPrice}
+                      {plan.price}
                     </span>
-                    <span className="text-xs font-bold opacity-60 uppercase tracking-widest">UZS / {isYearly && plan.name === "Yearly" ? "Year" : "Month"}</span>
+                    <span className="text-xs font-bold opacity-60 uppercase tracking-widest">UZS / {plan.period}</span>
                   </div>
-                  {plan.discount && isYearly && (
+                  {plan.discount && (
                     <p className="text-xs font-bold text-green-400 mt-2 uppercase tracking-widest">{plan.discount}</p>
                   )}
                 </div>
