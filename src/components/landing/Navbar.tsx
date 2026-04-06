@@ -47,7 +47,7 @@ export function Navbar() {
         
         <div className="hidden lg:flex items-center gap-8 text-[11px] font-bold uppercase tracking-[0.2em] text-slate-600 dark:text-slate-400">
           <Link href="#" className="hover:text-primary transition-colors">Bosh sahifa</Link>
-          <Link href="#features" className="hover:text-primary transition-colors">Haqida</Link>
+          <Link href="#features" className="hover:text-primary transition-colors">Ilova</Link>
           <Link href="#pricing" className="hover:text-primary transition-colors">Narxlar</Link>
           <Link href="#testimonials" className="hover:text-primary transition-colors">FAQ</Link>
         </div>
@@ -78,7 +78,7 @@ export function Navbar() {
               <SheetContent side="right" className="bg-white dark:bg-slate-950 border-slate-200 dark:border-white/10">
                 <div className="flex flex-col gap-8 mt-12 text-sm font-bold uppercase tracking-widest text-slate-600 dark:text-slate-400">
                   <Link href="#" className="hover:text-primary transition-colors">Bosh sahifa</Link>
-                  <Link href="#features" className="hover:text-primary transition-colors">Haqida</Link>
+                  <Link href="#features" className="hover:text-primary transition-colors">Ilova</Link>
                   <Link href="#pricing" className="hover:text-primary transition-colors">Narxlar</Link>
                   <Link href="#testimonials" className="hover:text-primary transition-colors">FAQ</Link>
                   <Button className="bg-primary hover:bg-primary/90 text-white font-bold rounded-full h-12">

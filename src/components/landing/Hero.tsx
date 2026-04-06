@@ -37,7 +37,7 @@ export function Hero() {
         >
           <div className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
           <span className="text-[10px] md:text-xs font-bold uppercase tracking-widest text-slate-600 dark:text-slate-400">
-            Hozirda: 2000+ faol asoschilar
+            Hozirda: 300+ faol foydalanuvchilar
           </span>
         </motion.div>
         
@@ -48,8 +48,8 @@ export function Hero() {
             transition={{ duration: 0.8, ease: "easeOut" }}
             className="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-black tracking-tighter leading-[1.1] text-slate-900 dark:text-white"
           >
-            Sizning startup <br />
-            <span className="text-primary">kelajagingiz</span> shu yerda
+            G'oyangizni real <br />
+            <span className="text-primary">startupga</span> aylantiring
           </motion.h1>
           
           <motion.p 
@@ -58,7 +58,7 @@ export function Hero() {
             transition={{ delay: 0.3 }}
             className="text-base md:text-xl text-slate-600 dark:text-slate-400 font-medium max-w-2xl mx-auto px-4"
           >
-            O‘zbekistonning eng kuchli asoschilari jamiyati endi sizning smartfoningizda. Kurslar, networking va investitsiyalar.
+            O‘zbekistonning eng kuchli asoschilari jamiyati endi sizning smartfoningizda. maqolalar, online kurslar va masterklaslar.
           </motion.p>
 
           <motion.div 
