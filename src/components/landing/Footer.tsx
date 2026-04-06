@@ -1,63 +1,52 @@
 import Link from "next/link"
-import { Rocket, Twitter, Linkedin, Github } from "lucide-react"
+import { Rocket, Twitter, Linkedin, Github, Instagram } from "lucide-react"
 
 export function Footer() {
   return (
-    <footer className="bg-background border-t border-border pt-16 pb-8">
+    <footer className="bg-background border-t border-white/5 pt-20 pb-10">
       <div className="container mx-auto px-4">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-12 mb-16">
-          <div className="col-span-2 md:col-span-1 space-y-6">
+        <div className="flex flex-col md:flex-row justify-between items-start gap-12 mb-16">
+          <div className="max-w-xs space-y-6">
             <Link href="/" className="flex items-center gap-2">
-              <div className="bg-primary p-1 rounded-lg">
-                <Rocket className="w-4 h-4 text-primary-foreground" />
+              <div className="bg-primary p-1.5 rounded-lg shadow-lg shadow-primary/20">
+                <Rocket className="w-5 h-5 text-white" />
               </div>
-              <span className="font-headline font-bold text-lg tracking-tight">FoundersFlow</span>
+              <span className="font-bold text-xl tracking-tight text-white">Founders Community</span>
             </Link>
             <p className="text-muted-foreground text-sm leading-relaxed">
-              The premium growth community for high-impact technology founders.
+              O'zbekistonning eng faol va natijador startup asoschilari jamiyati. Kelajakni birga quramiz.
             </p>
             <div className="flex gap-4">
-              <Link href="#" className="text-muted-foreground hover:text-accent transition-colors"><Twitter className="w-5 h-5" /></Link>
-              <Link href="#" className="text-muted-foreground hover:text-accent transition-colors"><Linkedin className="w-5 h-5" /></Link>
-              <Link href="#" className="text-muted-foreground hover:text-accent transition-colors"><Github className="w-5 h-5" /></Link>
+              <Link href="#" className="text-muted-foreground hover:text-primary transition-colors p-2 bg-white/5 rounded-full"><Twitter className="w-5 h-5" /></Link>
+              <Link href="#" className="text-muted-foreground hover:text-primary transition-colors p-2 bg-white/5 rounded-full"><Linkedin className="w-5 h-5" /></Link>
+              <Link href="#" className="text-muted-foreground hover:text-primary transition-colors p-2 bg-white/5 rounded-full"><Instagram className="w-5 h-5" /></Link>
             </div>
           </div>
 
-          <div className="space-y-4">
-            <h4 className="font-bold text-white uppercase text-xs tracking-widest">Community</h4>
-            <ul className="space-y-2 text-sm text-muted-foreground">
-              <li><Link href="#" className="hover:text-accent transition-colors">Membership</Link></li>
-              <li><Link href="#" className="hover:text-accent transition-colors">Success Stories</Link></li>
-              <li><Link href="#" className="hover:text-accent transition-colors">Resources</Link></li>
-              <li><Link href="#" className="hover:text-accent transition-colors">Events</Link></li>
-            </ul>
-          </div>
-
-          <div className="space-y-4">
-            <h4 className="font-bold text-white uppercase text-xs tracking-widest">Company</h4>
-            <ul className="space-y-2 text-sm text-muted-foreground">
-              <li><Link href="#" className="hover:text-accent transition-colors">About Us</Link></li>
-              <li><Link href="#" className="hover:text-accent transition-colors">Manifesto</Link></li>
-              <li><Link href="#" className="hover:text-accent transition-colors">Careers</Link></li>
-              <li><Link href="#" className="hover:text-accent transition-colors">Press</Link></li>
-            </ul>
-          </div>
-
-          <div className="space-y-4">
-            <h4 className="font-bold text-white uppercase text-xs tracking-widest">Legal</h4>
-            <ul className="space-y-2 text-sm text-muted-foreground">
-              <li><Link href="#" className="hover:text-accent transition-colors">Privacy Policy</Link></li>
-              <li><Link href="#" className="hover:text-accent transition-colors">Terms of Service</Link></li>
-              <li><Link href="#" className="hover:text-accent transition-colors">Code of Conduct</Link></li>
-            </ul>
+          <div className="grid grid-cols-2 gap-16">
+            <div className="space-y-4">
+              <h4 className="font-bold text-white uppercase text-xs tracking-widest">Resurslar</h4>
+              <ul className="space-y-3 text-sm text-muted-foreground">
+                <li><Link href="#" className="hover:text-primary transition-colors">Yordam markazi</Link></li>
+                <li><Link href="#" className="hover:text-primary transition-colors">Qo'llanmalar</Link></li>
+                <li><Link href="#" className="hover:text-primary transition-colors">Hamkorlik</Link></li>
+              </ul>
+            </div>
+            <div className="space-y-4">
+              <h4 className="font-bold text-white uppercase text-xs tracking-widest">Hujjatlar</h4>
+              <ul className="space-y-3 text-sm text-muted-foreground">
+                <li><Link href="#" className="hover:text-primary transition-colors">Maxfiylik siyosati</Link></li>
+                <li><Link href="#" className="hover:text-primary transition-colors">Foydalanish shartlari</Link></li>
+              </ul>
+            </div>
           </div>
         </div>
 
-        <div className="border-t border-border pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-muted-foreground">
-          <p>© 2024 FoundersFlow Inc. All rights reserved.</p>
-          <div className="flex gap-8">
-            <p>Made for Founders by Founders.</p>
-          </div>
+        <div className="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-muted-foreground">
+          <p>© 2024 Founders Community. Barcha huquqlar himoyalangan.</p>
+          <p className="flex items-center gap-1.5">
+            O'zbekiston bo'ylab 2000+ faol asoschilar bilan birga.
+          </p>
         </div>
       </div>
     </footer>

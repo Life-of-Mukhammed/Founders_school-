@@ -1,34 +1,52 @@
 {
   "placeholderImages": [
     {
-      "id": "hero-bg",
-      "description": "Modern coworking space with tech entrepreneurs",
-      "imageUrl": "https://picsum.photos/seed/founders-hero/1200/800",
-      "imageHint": "modern workspace"
+      "id": "app-mockup",
+      "description": "Founders Community App UI Mockup",
+      "imageUrl": "https://picsum.photos/seed/app-ui/800/1200",
+      "imageHint": "mobile app"
+    },
+    {
+      "id": "feature-courses",
+      "description": "Online courses interface preview",
+      "imageUrl": "https://picsum.photos/seed/courses/400/300",
+      "imageHint": "education interface"
+    },
+    {
+      "id": "feature-webinars",
+      "description": "Live webinars interface preview",
+      "imageUrl": "https://picsum.photos/seed/webinars/400/300",
+      "imageHint": "video call"
+    },
+    {
+      "id": "feature-chat",
+      "description": "Community chat interface preview",
+      "imageUrl": "https://picsum.photos/seed/chat/400/300",
+      "imageHint": "messaging app"
+    },
+    {
+      "id": "feature-growth",
+      "description": "Growth tracking interface preview",
+      "imageUrl": "https://picsum.photos/seed/growth/400/300",
+      "imageHint": "dashboard charts"
     },
     {
       "id": "founder-1",
-      "description": "Tech founder success story 1",
-      "imageUrl": "https://picsum.photos/seed/founder1/400/400",
-      "imageHint": "entrepreneur portrait"
+      "description": "User testimonial avatar 1",
+      "imageUrl": "https://picsum.photos/seed/user1/200/200",
+      "imageHint": "person portrait"
     },
     {
       "id": "founder-2",
-      "description": "Tech founder success story 2",
-      "imageUrl": "https://picsum.photos/seed/founder2/400/400",
-      "imageHint": "startup founder"
+      "description": "User testimonial avatar 2",
+      "imageUrl": "https://picsum.photos/seed/user2/200/200",
+      "imageHint": "person portrait"
     },
     {
       "id": "founder-3",
-      "description": "Tech founder success story 3",
-      "imageUrl": "https://picsum.photos/seed/founder3/400/400",
-      "imageHint": "tech professional"
-    },
-    {
-      "id": "community-group",
-      "description": "Founders networking event",
-      "imageUrl": "https://picsum.photos/seed/networking/800/600",
-      "imageHint": "networking event"
+      "description": "User testimonial avatar 3",
+      "imageUrl": "https://picsum.photos/seed/user3/200/200",
+      "imageHint": "person portrait"
     }
   ]
 }
