@@ -46,11 +46,25 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-slate-200 dark:border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] md:text-xs text-slate-500 dark:text-muted-foreground text-center md:text-left">
-          <p>© 2024 Founders School. Barcha huquqlar himoyalangan.</p>
-          <p className="flex items-center gap-1.5">
-            O'zbekiston bo'ylab 2000+ faol asoschilar bilan birga.
-          </p>
+        <div className="border-t border-slate-200 dark:border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] md:text-xs text-slate-500 dark:text-muted-foreground text-center md:text-left">
+          <div className="space-y-2">
+            <p>© 2024 Founders School. Barcha huquqlar himoyalangan.</p>
+            <p className="flex items-center justify-center md:justify-start gap-1.5 font-medium">
+              O'zbekiston bo'ylab 2000+ faol asoschilar bilan birga.
+            </p>
+          </div>
+          
+          <Link 
+            href="https://www.instagram.com/life_of_mukhammed" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            className="group flex items-center gap-2 px-4 py-2 bg-slate-100 dark:bg-white/5 rounded-full transition-all hover:bg-primary/10 hover:text-primary border border-transparent hover:border-primary/20"
+          >
+            <span className="font-bold tracking-tight">Created by Mukhammadzokhid Mukhtarzhanov</span>
+            <div className="bg-primary/10 p-1 rounded-full group-hover:bg-primary transition-colors">
+              <Instagram className="w-3.5 h-3.5 text-primary group-hover:text-white transition-colors" />
+            </div>
+          </Link>
         </div>
       </div>
     </footer>
