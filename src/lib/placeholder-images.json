@@ -3,49 +3,31 @@
     {
       "id": "app-mockup",
       "description": "Founders Community App UI Mockup",
-      "imageUrl": "https://picsum.photos/seed/app-ui/800/1200",
+      "imageUrl": "https://picsum.photos/seed/founders-app/800/1200",
       "imageHint": "mobile app"
     },
     {
-      "id": "feature-courses",
-      "description": "Online courses interface preview",
-      "imageUrl": "https://picsum.photos/seed/courses/400/300",
-      "imageHint": "education interface"
+      "id": "abstract-1",
+      "description": "Abstract 3D Shape 1",
+      "imageUrl": "https://picsum.photos/seed/abstract1/600/600",
+      "imageHint": "abstract 3d"
     },
     {
-      "id": "feature-webinars",
-      "description": "Live webinars interface preview",
-      "imageUrl": "https://picsum.photos/seed/webinars/400/300",
-      "imageHint": "video call"
+      "id": "abstract-2",
+      "description": "Abstract 3D Shape 2",
+      "imageUrl": "https://picsum.photos/seed/abstract2/600/600",
+      "imageHint": "abstract 3d"
     },
     {
-      "id": "feature-chat",
-      "description": "Community chat interface preview",
-      "imageUrl": "https://picsum.photos/seed/chat/400/300",
-      "imageHint": "messaging app"
-    },
-    {
-      "id": "feature-growth",
-      "description": "Growth tracking interface preview",
-      "imageUrl": "https://picsum.photos/seed/growth/400/300",
-      "imageHint": "dashboard charts"
-    },
-    {
-      "id": "founder-1",
-      "description": "User testimonial avatar 1",
-      "imageUrl": "https://picsum.photos/seed/user1/200/200",
+      "id": "avatar-1",
+      "description": "User Avatar 1",
+      "imageUrl": "https://picsum.photos/seed/user1/100/100",
       "imageHint": "person portrait"
     },
     {
-      "id": "founder-2",
-      "description": "User testimonial avatar 2",
-      "imageUrl": "https://picsum.photos/seed/user2/200/200",
-      "imageHint": "person portrait"
-    },
-    {
-      "id": "founder-3",
-      "description": "User testimonial avatar 3",
-      "imageUrl": "https://picsum.photos/seed/user3/200/200",
+      "id": "avatar-2",
+      "description": "User Avatar 2",
+      "imageUrl": "https://picsum.photos/seed/user2/100/100",
       "imageHint": "person portrait"
     }
   ]

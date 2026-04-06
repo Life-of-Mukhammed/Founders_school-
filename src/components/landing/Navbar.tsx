@@ -6,7 +6,6 @@ import { Rocket, Moon, Sun } from "lucide-react"
 import { useEffect, useState } from "react"
 import { cn } from "@/lib/utils"
 import { useTheme } from "@/components/ThemeProvider"
-import { motion } from "framer-motion"
 
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false)
@@ -20,70 +19,42 @@ export function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll)
   }, [])
 
-  const scrollToCTA = () => {
-    document.getElementById('final-cta')?.scrollIntoView({ behavior: 'smooth' });
-  };
-
   return (
     <nav 
       className={cn(
-        "fixed top-0 left-0 right-0 z-50 transition-all duration-500 ease-in-out px-4 py-4 md:px-8",
+        "fixed top-4 left-1/2 -translate-x-1/2 z-50 transition-all duration-500 w-[90%] max-w-6xl rounded-full px-8 py-3",
         isScrolled 
-          ? "bg-background/80 backdrop-blur-xl border-b border-white/5 py-3 shadow-sm" 
-          : "bg-transparent py-6"
+          ? "bg-white/70 dark:bg-slate-900/70 backdrop-blur-xl border border-white/20 shadow-2xl" 
+          : "bg-transparent"
       )}
     >
-      <div className="container mx-auto flex items-center justify-between">
-        {/* Logo Section */}
-        <Link 
-          href="/" 
-          className="flex items-center gap-3 group transition-transform duration-300 hover:scale-[1.02]"
-        >
-          <div className="relative">
-            <div className="absolute -inset-1 bg-primary/20 rounded-xl blur-md opacity-0 group-hover:opacity-100 transition-opacity"></div>
-            <div className="relative bg-gradient-to-br from-primary to-indigo-600 p-2 rounded-xl shadow-lg shadow-primary/20 transform transition-transform group-hover:rotate-12">
-              <Rocket className="w-5 h-5 text-white" />
-            </div>
+      <div className="flex items-center justify-between">
+        <Link href="/" className="flex items-center gap-2 group">
+          <div className="bg-primary p-1.5 rounded-lg">
+            <Rocket className="w-5 h-5 text-white" />
           </div>
-          
-          <div className="flex flex-col leading-tight">
-            <span className="font-extrabold text-lg md:text-xl tracking-tight text-foreground">
-              Founders Community
-            </span>
-            <span className="text-[10px] md:text-[11px] font-bold text-muted-foreground uppercase tracking-[0.2em]">
-              by <span className="text-primary/80">Startup Garage</span>
-            </span>
-          </div>
+          <span className="font-black text-xl tracking-tighter text-slate-900 dark:text-white uppercase">FOUNDERS</span>
         </Link>
         
-        {/* Actions */}
-        <div className="flex items-center gap-4 md:gap-6">
-          <div className="hidden md:flex items-center gap-8 text-sm font-medium text-muted-foreground">
-            <Link href="#features" className="hover:text-primary transition-colors">Xususiyatlar</Link>
-            <Link href="#partners" className="hover:text-primary transition-colors">Hamkorlar</Link>
-          </div>
+        <div className="hidden md:flex items-center gap-8 text-[11px] font-bold uppercase tracking-[0.2em] text-slate-500 dark:text-slate-400">
+          <Link href="#features" className="hover:text-primary transition-colors">Home</Link>
+          <Link href="#features" className="hover:text-primary transition-colors">About Us</Link>
+          <Link href="#features" className="hover:text-primary transition-colors">Pricing</Link>
+          <Link href="#features" className="hover:text-primary transition-colors">FAQ</Link>
+        </div>
 
+        <div className="flex items-center gap-4">
           <Button
             variant="ghost"
             size="icon"
             onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
-            className="rounded-full w-10 h-10 hover:bg-primary/10"
+            className="rounded-full w-10 h-10 hover:bg-slate-200 dark:hover:bg-slate-800"
           >
-            {theme === "dark" ? (
-              <Sun className="h-5 w-5 text-yellow-500" />
-            ) : (
-              <Moon className="h-5 w-5 text-slate-700" />
-            )}
+            {theme === "dark" ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
           </Button>
           
-          <Button 
-            onClick={scrollToCTA}
-            className="relative group bg-primary hover:bg-primary/90 text-white border-none font-bold px-6 py-5 rounded-full shadow-xl shadow-primary/20 overflow-hidden transition-all active:scale-95"
-          >
-            <span className="relative z-10 flex items-center gap-2">
-              Download App
-            </span>
-            <div className="absolute inset-0 bg-gradient-to-r from-white/0 via-white/20 to-white/0 -translate-x-full group-hover:animate-shimmer transition-transform"></div>
+          <Button className="bg-primary hover:bg-primary/90 text-white font-bold rounded-full px-8 h-12 shadow-xl shadow-primary/20">
+            Contact →
           </Button>
         </div>
       </div>
