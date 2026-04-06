@@ -1,8 +1,9 @@
+
 "use client"
 
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { Rocket, Moon, Sun } from "lucide-react"
+import { Rocket, Moon, Sun, Shield } from "lucide-react"
 import { useEffect, useState } from "react"
 import { cn } from "@/lib/utils"
 import { useTheme } from "@/components/ThemeProvider"
@@ -31,16 +32,16 @@ export function Navbar() {
       <div className="flex items-center justify-between">
         <Link href="/" className="flex items-center gap-2 group">
           <div className="bg-primary p-1.5 rounded-lg">
-            <Rocket className="w-5 h-5 text-white" />
+            <Shield className="w-5 h-5 text-white" />
           </div>
-          <span className="font-black text-xl tracking-tighter text-slate-900 dark:text-white uppercase">FOUNDERS</span>
+          <span className="font-black text-xl tracking-tighter text-slate-900 dark:text-white uppercase">GUARRENT</span>
         </Link>
         
         <div className="hidden md:flex items-center gap-8 text-[11px] font-bold uppercase tracking-[0.2em] text-slate-500 dark:text-slate-400">
-          <Link href="#features" className="hover:text-primary transition-colors">Home</Link>
+          <Link href="#" className="hover:text-primary transition-colors">Home</Link>
           <Link href="#features" className="hover:text-primary transition-colors">About Us</Link>
-          <Link href="#features" className="hover:text-primary transition-colors">Pricing</Link>
-          <Link href="#features" className="hover:text-primary transition-colors">FAQ</Link>
+          <Link href="#pricing" className="hover:text-primary transition-colors">Pricing</Link>
+          <Link href="#testimonials" className="hover:text-primary transition-colors">FAQ</Link>
         </div>
 
         <div className="flex items-center gap-4">
@@ -53,11 +54,31 @@ export function Navbar() {
             {theme === "dark" ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
           </Button>
           
-          <Button className="bg-primary hover:bg-primary/90 text-white font-bold rounded-full px-8 h-12 shadow-xl shadow-primary/20">
-            Contact →
+          <Button className="bg-primary hover:bg-primary/90 text-white font-bold rounded-full px-8 h-12 shadow-xl shadow-primary/20 group">
+            Contact 
+            <ArrowRight className="ml-2 w-4 h-4 transition-transform group-hover:translate-x-1" />
           </Button>
         </div>
       </div>
     </nav>
+  )
+}
+
+function ArrowRight({ className }: { className?: string }) {
+  return (
+    <svg 
+      xmlns="http://www.w3.org/2000/svg" 
+      width="24" 
+      height="24" 
+      viewBox="0 0 24 24" 
+      fill="none" 
+      stroke="currentColor" 
+      strokeWidth="2" 
+      strokeLinecap="round" 
+      strokeLinejoin="round" 
+      className={className}
+    >
+      <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+    </svg>
   )
 }
