@@ -8,11 +8,14 @@ export function Footer() {
       <div className="container mx-auto px-4">
         <div className="flex flex-col lg:flex-row justify-between items-start gap-12 mb-12 md:mb-16">
           <div className="max-w-xs space-y-6">
-            <Link href="/" className="flex items-center gap-2">
+            <Link href="/" className="flex items-center gap-2 group">
               <div className="bg-primary p-1.5 rounded-lg shadow-lg shadow-primary/20">
                 <Rocket className="w-5 h-5 text-white" />
               </div>
-              <span className="font-bold text-xl tracking-tight text-slate-900 dark:text-white">Founders School</span>
+              <div className="flex flex-col leading-none">
+                <span className="font-bold text-xl tracking-tight text-slate-900 dark:text-white">Founders School</span>
+                <span className="text-[10px] font-bold text-slate-500 dark:text-slate-400 uppercase tracking-widest mt-0.5">Startup Garage</span>
+              </div>
             </Link>
             <p className="text-slate-600 dark:text-muted-foreground text-sm leading-relaxed">
               O'zbekistonning eng kuchli startup asoschilari hamjamiyati. Kelajakni birga quramiz.

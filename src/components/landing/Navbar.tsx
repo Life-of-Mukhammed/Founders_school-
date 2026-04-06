@@ -39,7 +39,10 @@ export function Navbar() {
           <div className="bg-primary p-1 md:p-1.5 rounded-lg shadow-lg shadow-primary/20">
             <Rocket className="w-4 h-4 md:w-5 md:h-5 text-white" />
           </div>
-          <span className="font-bold text-base md:text-xl tracking-tight text-slate-900 dark:text-white">Founders School</span>
+          <div className="flex flex-col leading-none">
+            <span className="font-bold text-base md:text-xl tracking-tight text-slate-900 dark:text-white">Founders School</span>
+            <span className="text-[9px] md:text-[10px] font-bold text-slate-500 dark:text-slate-400 uppercase tracking-[0.1em] mt-0.5">Startup Garage</span>
+          </div>
         </Link>
         
         <div className="hidden lg:flex items-center gap-8 text-[11px] font-bold uppercase tracking-[0.2em] text-slate-600 dark:text-slate-400">
