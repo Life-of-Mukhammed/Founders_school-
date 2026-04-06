@@ -1,11 +1,12 @@
+
 import type {Metadata} from 'next';
 import './globals.css';
 import { ThemeProvider } from '@/components/ThemeProvider';
 import { ShootingStars } from '@/components/ui/shooting-stars';
 
 export const metadata: Metadata = {
-  title: 'Founders Community | O\'zbekiston yetakchi startup asoschilari uchun',
-  description: 'Ta\'lim, networking va investitsiya imkoniyatlari — endi telefoningizda. Founders Community mobil ilovasini yuklab oling.',
+  title: 'Founders School | O\'zbekiston yetakchi startup asoschilari uchun',
+  description: 'Ta\'lim, networking va investitsiya imkoniyatlari — endi telefoningizda. Founders School mobil ilovasini yuklab oling.',
 };
 
 export default function RootLayout({
