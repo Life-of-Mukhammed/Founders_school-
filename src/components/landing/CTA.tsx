@@ -14,11 +14,11 @@ export function CTA() {
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="bg-gradient-to-br from-primary via-violet-600 to-blue-500 rounded-[2rem] md:rounded-[2.5rem] p-8 md:p-24 text-center space-y-8 md:space-y-10 relative overflow-hidden shadow-[0_20px_50px_rgba(59,130,246,0.5)]"
+          className="bg-primary rounded-[2rem] md:rounded-[2.5rem] p-8 md:p-24 text-center space-y-8 md:space-y-10 relative overflow-hidden shadow-[0_20px_50px_rgba(59,130,246,0.3)]"
         >
           {/* Decorative elements */}
           <div className="absolute top-0 right-0 w-48 md:w-96 h-48 md:h-96 bg-white/20 rounded-full blur-[100px] -translate-y-1/2 translate-x-1/2"></div>
-          <div className="absolute bottom-0 left-0 w-48 md:w-96 h-48 md:h-96 bg-accent/30 rounded-full blur-[100px] translate-y-1/2 -translate-x-1/2"></div>
+          <div className="absolute bottom-0 left-0 w-48 md:w-96 h-48 md:h-96 bg-black/10 rounded-full blur-[100px] translate-y-1/2 -translate-x-1/2"></div>
           
           <div className="relative z-10 space-y-6 md:space-y-8">
             <h2 className="text-3xl md:text-6xl font-black text-white tracking-tight">Ilovani hozir yuklab oling</h2>
