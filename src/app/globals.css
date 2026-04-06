@@ -24,8 +24,28 @@
     --input: 214.3 31.8% 91.4%;
     --ring: 239 84% 67%;
     --radius: 1rem;
-    --chart-1: 239 84% 67%;
-    --chart-2: 217 91% 60%;
+  }
+
+  .dark {
+    --background: 222 47% 4%;
+    --foreground: 210 40% 98%;
+    --card: 222 47% 4%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222 47% 4%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 239 84% 67%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 217.2 32.6% 12%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 12%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 217 91% 60%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 239 84% 67%;
   }
 }
 
@@ -34,13 +54,27 @@
     @apply border-border;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground transition-colors duration-500;
     font-feature-settings: "rlig" 1, "calt" 1;
   }
 }
 
 .bg-premium-gradient {
-  background: radial-gradient(circle at top right, hsla(239, 84%, 67%, 0.05), transparent),
-              radial-gradient(circle at bottom left, hsla(217, 91%, 60%, 0.03), transparent),
-              linear-gradient(to bottom, #ffffff, #f8fafc);
+  background: radial-gradient(circle at top right, hsla(239, 84%, 67%, 0.1), transparent),
+              radial-gradient(circle at bottom left, hsla(217, 91%, 60%, 0.05), transparent),
+              linear-gradient(to bottom, transparent, transparent);
+}
+
+.dark .bg-premium-gradient {
+  background: radial-gradient(circle at top right, hsla(239, 84%, 67%, 0.15), transparent),
+              radial-gradient(circle at bottom left, hsla(217, 91%, 60%, 0.1), transparent);
+}
+
+@keyframes shimmer {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(100%); }
+}
+
+.animate-shimmer {
+  animation: shimmer 2.5s infinite linear;
 }

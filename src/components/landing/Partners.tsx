@@ -1,5 +1,8 @@
+"use client"
+
 import React from "react"
 import { cn } from "@/lib/utils"
+import { motion } from "framer-motion"
 
 const sponsors = [
   {
@@ -66,34 +69,58 @@ const partners = [
 
 export function Partners() {
   return (
-    <section id="partners" className="py-24 bg-[#0B0F19] border-y border-white/5">
+    <section id="partners" className="py-24 bg-muted/30 border-y border-border">
       <div className="container mx-auto px-4 text-center space-y-20">
         {/* Homiylyar */}
         <div className="space-y-10">
-          <h3 className="text-3xl md:text-4xl font-bold text-white tracking-tight">Homiylyar</h3>
+          <motion.h3 
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="text-3xl md:text-4xl font-bold text-foreground tracking-tight"
+          >
+            Homiylyar
+          </motion.h3>
           <div className="flex flex-wrap justify-center items-center gap-4 md:gap-6">
             {sponsors.map((s, idx) => (
-              <div 
+              <motion.div 
                 key={idx} 
-                className="bg-white px-8 py-5 rounded-2xl shadow-xl flex items-center justify-center min-w-[200px] hover:scale-105 transition-transform duration-300"
+                initial={{ opacity: 0, scale: 0.9 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true }}
+                transition={{ delay: idx * 0.1 }}
+                whileHover={{ y: -5 }}
+                className="bg-white px-8 py-5 rounded-2xl shadow-xl flex items-center justify-center min-w-[200px]"
               >
                 {s.logo}
-              </div>
+              </motion.div>
             ))}
           </div>
         </div>
 
         {/* Hamkorlar */}
         <div className="space-y-10">
-          <h3 className="text-3xl md:text-4xl font-bold text-white tracking-tight">Hamkorlar</h3>
+          <motion.h3 
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="text-3xl md:text-4xl font-bold text-foreground tracking-tight"
+          >
+            Hamkorlar
+          </motion.h3>
           <div className="flex flex-wrap justify-center items-center gap-4 md:gap-6">
             {partners.map((p, idx) => (
-              <div 
+              <motion.div 
                 key={idx} 
-                className="bg-white px-8 py-5 rounded-2xl shadow-xl flex items-center justify-center min-w-[200px] hover:scale-105 transition-transform duration-300"
+                initial={{ opacity: 0, scale: 0.9 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true }}
+                transition={{ delay: idx * 0.1 }}
+                whileHover={{ y: -5 }}
+                className="bg-white px-8 py-5 rounded-2xl shadow-xl flex items-center justify-center min-w-[200px]"
               >
                 {p.logo}
-              </div>
+              </motion.div>
             ))}
           </div>
         </div>

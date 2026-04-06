@@ -2,12 +2,15 @@
 
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { Rocket } from "lucide-react"
+import { Rocket, Moon, Sun } from "lucide-react"
 import { useEffect, useState } from "react"
 import { cn } from "@/lib/utils"
+import { useTheme } from "@/components/ThemeProvider"
+import { motion } from "framer-motion"
 
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false)
+  const { theme, setTheme } = useTheme()
 
   useEffect(() => {
     const handleScroll = () => {
@@ -26,7 +29,7 @@ export function Navbar() {
       className={cn(
         "fixed top-0 left-0 right-0 z-50 transition-all duration-500 ease-in-out px-4 py-4 md:px-8",
         isScrolled 
-          ? "bg-background/80 backdrop-blur-xl border-b border-white/5 py-3" 
+          ? "bg-background/80 backdrop-blur-xl border-b border-white/5 py-3 shadow-sm" 
           : "bg-transparent py-6"
       )}
     >
@@ -44,21 +47,34 @@ export function Navbar() {
           </div>
           
           <div className="flex flex-col leading-tight">
-            <span className="font-extrabold text-lg md:text-xl tracking-tight text-white animate-in fade-in slide-in-from-left-4 duration-500">
+            <span className="font-extrabold text-lg md:text-xl tracking-tight text-foreground">
               Founders Community
             </span>
-            <span className="text-[10px] md:text-[11px] font-bold text-muted-foreground uppercase tracking-[0.2em] animate-in fade-in slide-in-from-left-6 duration-700 delay-100">
+            <span className="text-[10px] md:text-[11px] font-bold text-muted-foreground uppercase tracking-[0.2em]">
               by <span className="text-primary/80">Startup Garage</span>
             </span>
           </div>
         </Link>
         
         {/* Actions */}
-        <div className="flex items-center gap-6 animate-in fade-in slide-in-from-right-4 duration-500">
+        <div className="flex items-center gap-4 md:gap-6">
           <div className="hidden md:flex items-center gap-8 text-sm font-medium text-muted-foreground">
-            <Link href="#features" className="hover:text-white transition-colors">Xususiyatlar</Link>
-            <Link href="#partners" className="hover:text-white transition-colors">Hamkorlar</Link>
+            <Link href="#features" className="hover:text-primary transition-colors">Xususiyatlar</Link>
+            <Link href="#partners" className="hover:text-primary transition-colors">Hamkorlar</Link>
           </div>
+
+          <Button
+            variant="ghost"
+            size="icon"
+            onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
+            className="rounded-full w-10 h-10 hover:bg-primary/10"
+          >
+            {theme === "dark" ? (
+              <Sun className="h-5 w-5 text-yellow-500" />
+            ) : (
+              <Moon className="h-5 w-5 text-slate-700" />
+            )}
+          </Button>
           
           <Button 
             onClick={scrollToCTA}
