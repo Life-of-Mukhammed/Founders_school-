@@ -1,4 +1,3 @@
-
 "use client";
 
 import { motion } from "framer-motion";
@@ -35,14 +34,14 @@ const features = [
 
 export function Features() {
   return (
-    <section className="py-24 bg-slate-950 overflow-hidden">
+    <section id="features" className="py-24 bg-white dark:bg-slate-950 overflow-hidden transition-colors duration-500">
       <div className="container mx-auto px-4">
         <div className="text-center mb-24 space-y-4">
           <motion.h2 
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-3xl md:text-5xl font-black tracking-tight text-white uppercase"
+            className="text-3xl md:text-5xl font-black tracking-tight text-slate-900 dark:text-white uppercase"
           >
             Founders School hamjamiyatida <br />
             <span className="text-primary">nimalar bor?</span>
@@ -67,10 +66,10 @@ export function Features() {
                 transition={{ duration: 0.6, ease: "easeOut" }}
                 className="flex-1 space-y-6 text-center md:text-left"
               >
-                <h3 className="text-2xl md:text-4xl font-extrabold text-white leading-tight">
+                <h3 className="text-2xl md:text-4xl font-extrabold text-slate-900 dark:text-white leading-tight">
                   {feature.title}
                 </h3>
-                <p className="text-slate-400 text-lg md:text-xl leading-relaxed max-w-xl">
+                <p className="text-slate-500 dark:text-slate-400 text-lg md:text-xl leading-relaxed max-w-xl">
                   {feature.description}
                 </p>
               </motion.div>
@@ -87,8 +86,8 @@ export function Features() {
                 <div className="absolute inset-0 bg-primary/20 rounded-full blur-[80px] group-hover:bg-primary/30 transition-colors duration-500" />
                 
                 {/* Mockup Container */}
-                <div className="relative mx-auto w-[280px] h-[580px] md:w-[320px] md:h-[650px] bg-slate-900 rounded-[3rem] border-[8px] border-slate-800 shadow-[0_40px_80px_-15px_rgba(0,0,0,0.6)] overflow-hidden z-10 transition-transform duration-500 group-hover:scale-[1.02]">
-                  <div className="absolute top-0 left-1/2 -translate-x-1/2 w-32 h-6 bg-slate-800 rounded-b-2xl z-20" />
+                <div className="relative mx-auto w-[280px] h-[580px] md:w-[320px] md:h-[650px] bg-white dark:bg-slate-900 rounded-[3rem] border-[8px] border-slate-200 dark:border-slate-800 shadow-[0_40px_80px_-15px_rgba(0,0,0,0.2)] dark:shadow-[0_40px_80px_-15px_rgba(0,0,0,0.6)] overflow-hidden z-10 transition-transform duration-500 group-hover:scale-[1.02]">
+                  <div className="absolute top-0 left-1/2 -translate-x-1/2 w-32 h-6 bg-slate-200 dark:bg-slate-800 rounded-b-2xl z-20" />
                   {PlaceHolderImages.find(img => img.id === feature.imageId) && (
                     <Image 
                       src={PlaceHolderImages.find(img => img.id === feature.imageId)!.imageUrl}

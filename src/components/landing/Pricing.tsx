@@ -1,4 +1,3 @@
-
 "use client"
 
 import { motion } from "framer-motion"
@@ -10,56 +9,56 @@ const plans = [
   {
     name: "Free",
     price: "0",
-    period: "Month",
-    description: "Boshlang'ich xavfsizlik xizmati",
+    period: "Oylik",
+    description: "Boshlang'ich hamjamiyat a'zoligi",
     features: [
-      "Basic security alerts",
-      "Limited support",
-      "Community access"
+      "Asosiy networking",
+      "Jamiyat forumi",
+      "Haftalik yangiliklar"
     ],
-    badge: "Starter",
-    buttonText: "Get Started",
+    badge: "Boshlovchi",
+    buttonText: "Hozir qo'shiling",
     icon: ShieldCheck,
     highlight: false,
   },
   {
-    name: "Monthly",
+    name: "Professional",
     price: "100,000",
-    period: "Month",
-    description: "To'liq himoya va tezkor javob",
+    period: "Oylik",
+    description: "To'liq kirish va networking",
     features: [
-      "24/7 patrol monitoring",
-      "Fast response team",
-      "Real-time mobile alerts",
-      "Priority support"
+      "Barcha onlayn kurslar",
+      "Jonli vebinarlar",
+      "Yopiq chatlar",
+      "Mentorlik sessiyalari"
     ],
-    badge: "Most Popular",
-    buttonText: "Subscribe Now",
+    badge: "Eng ommabop",
+    buttonText: "Obuna bo'ling",
     icon: Zap,
     highlight: true,
   },
   {
-    name: "Yearly",
+    name: "Investor",
     price: "1,000,000",
-    period: "Year",
-    description: "Maksimal xavfsizlik va VIP xizmat",
+    period: "Yillik",
+    description: "Eksklyuziv imkoniyatlar",
     features: [
-      "Everything in Monthly",
-      "Dedicated security officer",
-      "Advanced protection system",
-      "VIP support"
+      "Barcha Pro imkoniyatlar",
+      "Demo Day kirish",
+      "Investorlar bilan aloqa",
+      "VIP tadbirlar"
     ],
-    badge: "Best Value",
-    buttonText: "Subscribe & Save",
+    badge: "Eng yaxshi qiymat",
+    buttonText: "Hozir boshlang",
     icon: Crown,
     highlight: false,
-    discount: "Save 20%"
+    discount: "20% tejash"
   }
 ]
 
 export function Pricing() {
   return (
-    <section id="pricing" className="py-24 relative overflow-hidden bg-white dark:bg-slate-950">
+    <section id="pricing" className="py-24 relative overflow-hidden bg-white dark:bg-slate-950 transition-colors duration-500">
       {/* Background Decorative Elements */}
       <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/10 rounded-full blur-[120px] -z-10" />
       <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-accent/10 rounded-full blur-[120px] -z-10" />
@@ -72,8 +71,8 @@ export function Pricing() {
             viewport={{ once: true }}
             className="text-4xl md:text-6xl font-black tracking-tighter text-slate-900 dark:text-white uppercase"
           >
-            Simple & Affordable <br />
-            <span className="text-primary">Protection Plans</span>
+            Oddiy va shaffof <br />
+            <span className="text-primary">Narxlarimiz</span>
           </motion.h2>
           <motion.p 
             initial={{ opacity: 0 }}
@@ -82,7 +81,7 @@ export function Pricing() {
             transition={{ delay: 0.2 }}
             className="text-lg text-slate-500 dark:text-slate-400 font-medium"
           >
-            Choose the plan that fits your needs
+            Sizga mos keladigan rejani tanlang
           </motion.p>
         </div>
 
@@ -99,7 +98,7 @@ export function Pricing() {
                 "relative rounded-[2.5rem] p-10 flex flex-col justify-between transition-all duration-500",
                 plan.highlight 
                   ? "bg-primary text-white shadow-[0_40px_80px_-15px_rgba(59,130,246,0.3)] scale-105 z-10" 
-                  : "bg-white/50 dark:bg-slate-900/50 backdrop-blur-xl border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white"
+                  : "bg-white dark:bg-slate-900/50 backdrop-blur-xl border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white"
               )}
             >
               {/* Badge */}
@@ -123,7 +122,7 @@ export function Pricing() {
                     <span className="text-xs font-bold opacity-60 uppercase tracking-widest">UZS / {plan.period}</span>
                   </div>
                   {plan.discount && (
-                    <p className="text-xs font-bold text-green-400 mt-2 uppercase tracking-widest">{plan.discount}</p>
+                    <p className="text-xs font-bold text-green-500 dark:text-green-400 mt-2 uppercase tracking-widest">{plan.discount}</p>
                   )}
                 </div>
 
@@ -160,10 +159,10 @@ export function Pricing() {
           viewport={{ once: true }}
           className="mt-24 text-center p-12 rounded-[2.5rem] bg-slate-900 dark:bg-white text-white dark:text-slate-900 shadow-2xl space-y-8"
         >
-          <h3 className="text-3xl md:text-4xl font-black tracking-tight uppercase">Your safety starts today</h3>
-          <p className="max-w-xl mx-auto opacity-70 font-medium">Bizning professional xavfsizlik hamjamiyatimizga qo'shiling va oilangizni eng yuqori darajada himoya qiling.</p>
+          <h3 className="text-3xl md:text-4xl font-black tracking-tight uppercase">Muvaffaqiyatli kelajak bugundan boshlanadi</h3>
+          <p className="max-w-xl mx-auto opacity-70 font-medium">Professional hamjamiyatimizga qo'shiling va loyihangizni yangi bosqichga olib chiqing.</p>
           <Button size="lg" className="h-14 px-10 rounded-full bg-primary text-white hover:bg-primary/90 font-bold uppercase tracking-widest group shadow-2xl">
-            Get Protected
+            Boshlash
             <ArrowRight className="ml-2 w-4 h-4 transition-transform group-hover:translate-x-1" />
           </Button>
         </motion.div>
