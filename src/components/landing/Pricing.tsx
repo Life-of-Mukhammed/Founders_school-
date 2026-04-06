@@ -152,21 +152,6 @@ export function Pricing() {
             </motion.div>
           ))}
         </div>
-
-        {/* CTA Section Below */}
-        <motion.div 
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          className="mt-12 md:mt-24 text-center p-6 md:p-12 rounded-3xl md:rounded-[2.5rem] bg-primary text-white shadow-2xl space-y-4 md:space-y-8"
-        >
-          <h3 className="text-xl md:text-4xl font-black tracking-tight uppercase px-2">Muvaffaqiyatli kelajak bugundan boshlanadi</h3>
-          <p className="max-w-xl mx-auto opacity-70 font-medium text-xs md:text-base px-4">Professional hamjamiyatimizga qo'shiling va loyihangizni yangi bosqichga olib chiqing.</p>
-          <Button size="lg" className="h-11 md:h-14 px-6 md:px-10 rounded-full bg-white text-primary hover:bg-slate-50 font-bold uppercase tracking-widest group shadow-2xl">
-            Boshlash
-            <ArrowRight className="ml-2 w-4 h-4 transition-transform group-hover:translate-x-1" />
-          </Button>
-        </motion.div>
       </div>
     </section>
   )
