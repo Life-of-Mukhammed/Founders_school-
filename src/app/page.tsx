@@ -15,9 +15,9 @@ export default function Home() {
       <Navbar />
       <Hero />
       <FeatureTicker />
-      <SuccessStories />
       <Features />
       <Pricing />
+      <SuccessStories />
       <Partners />
       <CTA />
       <Footer />
