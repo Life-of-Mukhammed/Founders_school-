@@ -7,10 +7,9 @@ import { Partners } from "@/components/landing/Partners"
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-[#0B0F19]">
+    <main className="min-h-screen bg-white">
       <Navbar />
       <Hero />
-      
       <ValueProp />
       <CTA />
       <Partners />
