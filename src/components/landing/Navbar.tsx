@@ -57,7 +57,6 @@ export function Navbar() {
         <div className="flex items-center gap-6 animate-in fade-in slide-in-from-right-4 duration-500">
           <div className="hidden md:flex items-center gap-8 text-sm font-medium text-muted-foreground">
             <Link href="#features" className="hover:text-white transition-colors">Xususiyatlar</Link>
-            <Link href="#testimonials" className="hover:text-white transition-colors">Fikrlar</Link>
             <Link href="#partners" className="hover:text-white transition-colors">Hamkorlar</Link>
           </div>
           

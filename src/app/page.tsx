@@ -1,7 +1,6 @@
 import { Navbar } from "@/components/landing/Navbar"
 import { Hero } from "@/components/landing/Hero"
 import { ValueProp } from "@/components/landing/ValueProp"
-import { SuccessStories } from "@/components/landing/SuccessStories"
 import { CTA } from "@/components/landing/CTA"
 import { Footer } from "@/components/landing/Footer"
 import { Partners } from "@/components/landing/Partners"
@@ -13,7 +12,6 @@ export default function Home() {
       <Hero />
       
       <ValueProp />
-      <SuccessStories />
       <CTA />
       <Partners />
       <Footer />
