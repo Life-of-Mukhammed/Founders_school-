@@ -55,7 +55,7 @@ export function Navbar() {
           </Button>
           
           <Button className="bg-primary hover:bg-primary/90 text-white font-bold rounded-full px-8 h-12 shadow-xl shadow-primary/20 group">
-            Contact 
+            Download
             <ArrowRight className="ml-2 w-4 h-4 transition-transform group-hover:translate-x-1" />
           </Button>
         </div>
