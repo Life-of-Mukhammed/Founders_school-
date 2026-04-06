@@ -2,7 +2,7 @@
 "use client"
 
 import { Button } from "@/components/ui/button"
-import { Apple, PlayCircle, QrCode } from "lucide-react"
+import { Apple, PlayCircle } from "lucide-react"
 import { motion } from "framer-motion"
 
 export function CTA() {
@@ -36,19 +36,6 @@ export function CTA() {
                 Google Play
               </Button>
             </div>
-
-            <motion.div 
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.4 }}
-              className="pt-8 md:pt-12 flex flex-col items-center gap-4 text-white/80"
-            >
-              <div className="p-3 md:p-4 bg-white rounded-xl md:rounded-2xl shadow-2xl">
-                <QrCode className="w-24 h-24 md:w-32 md:h-32 text-slate-900" />
-              </div>
-              <p className="text-[10px] md:text-sm font-bold uppercase tracking-[0.2em]">Kamerangizni yo'naltiring va yuklab oling</p>
-            </motion.div>
           </div>
         </motion.div>
       </div>
