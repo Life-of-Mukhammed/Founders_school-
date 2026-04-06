@@ -4,9 +4,9 @@ import { Rocket, Twitter, Linkedin, Instagram } from "lucide-react"
 
 export function Footer() {
   return (
-    <footer className="bg-background border-t border-slate-200 dark:border-white/5 pt-20 pb-10">
+    <footer className="bg-background border-t border-slate-200 dark:border-white/5 pt-12 md:pt-20 pb-8 md:pb-10 transition-colors duration-500">
       <div className="container mx-auto px-4">
-        <div className="flex flex-col md:flex-row justify-between items-start gap-12 mb-16">
+        <div className="flex flex-col lg:flex-row justify-between items-start gap-12 mb-12 md:mb-16">
           <div className="max-w-xs space-y-6">
             <Link href="/" className="flex items-center gap-2">
               <div className="bg-primary p-1.5 rounded-lg shadow-lg shadow-primary/20">
@@ -24,7 +24,7 @@ export function Footer() {
             </div>
           </div>
 
-          <div className="grid grid-cols-2 gap-16">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-10 md:gap-16 w-full lg:w-auto">
             <div className="space-y-4">
               <h4 className="font-bold text-slate-900 dark:text-white uppercase text-xs tracking-widest">Resurslar</h4>
               <ul className="space-y-3 text-sm text-slate-600 dark:text-muted-foreground">
@@ -43,7 +43,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-slate-200 dark:border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-500 dark:text-muted-foreground">
+        <div className="border-t border-slate-200 dark:border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] md:text-xs text-slate-500 dark:text-muted-foreground text-center md:text-left">
           <p>© 2024 Founders School. Barcha huquqlar himoyalangan.</p>
           <p className="flex items-center gap-1.5">
             O'zbekiston bo'ylab 2000+ faol asoschilar bilan birga.
