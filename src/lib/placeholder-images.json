@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Modern coworking space with tech entrepreneurs",
+      "imageUrl": "https://picsum.photos/seed/founders-hero/1200/800",
+      "imageHint": "modern workspace"
+    },
+    {
+      "id": "founder-1",
+      "description": "Tech founder success story 1",
+      "imageUrl": "https://picsum.photos/seed/founder1/400/400",
+      "imageHint": "entrepreneur portrait"
+    },
+    {
+      "id": "founder-2",
+      "description": "Tech founder success story 2",
+      "imageUrl": "https://picsum.photos/seed/founder2/400/400",
+      "imageHint": "startup founder"
+    },
+    {
+      "id": "founder-3",
+      "description": "Tech founder success story 3",
+      "imageUrl": "https://picsum.photos/seed/founder3/400/400",
+      "imageHint": "tech professional"
+    },
+    {
+      "id": "community-group",
+      "description": "Founders networking event",
+      "imageUrl": "https://picsum.photos/seed/networking/800/600",
+      "imageHint": "networking event"
+    }
+  ]
 }
