@@ -4,8 +4,11 @@
 import { Button } from "@/components/ui/button"
 import { Apple, PlayCircle } from "lucide-react"
 import { motion } from "framer-motion"
+import Link from "next/link"
 
 export function CTA() {
+  const playStoreLink = "https://play.google.com/store/apps/details?id=com.shakhbozbek.FoundersSchool"
+
   return (
     <section id="final-cta" className="py-16 md:py-24 relative overflow-hidden">
       <div className="container mx-auto px-4">
@@ -27,13 +30,17 @@ export function CTA() {
             </p>
             
             <div className="pt-4 md:pt-6 flex flex-col sm:flex-row items-center justify-center gap-4 md:gap-6">
-              <Button size="lg" className="w-full sm:w-auto h-14 md:h-16 px-8 md:px-10 bg-white text-primary hover:bg-slate-50 font-bold text-lg group shadow-xl transition-all transform hover:scale-105 active:scale-95">
-                <Apple className="w-6 h-6 md:w-7 md:h-7 mr-3" />
-                App Store
+              <Button asChild size="lg" className="w-full sm:w-auto h-14 md:h-16 px-8 md:px-10 bg-white text-primary hover:bg-slate-50 font-bold text-lg group shadow-xl transition-all transform hover:scale-105 active:scale-95">
+                <Link href={playStoreLink} target="_blank" rel="noopener noreferrer">
+                  <Apple className="w-6 h-6 md:w-7 md:h-7 mr-3" />
+                  App Store
+                </Link>
               </Button>
-              <Button size="lg" variant="outline" className="w-full sm:w-auto h-14 md:h-16 px-8 md:px-10 border-white/40 text-white hover:bg-white/10 font-bold text-lg group transition-all transform hover:scale-105 active:scale-95">
-                <PlayCircle className="w-6 h-6 md:w-7 md:h-7 mr-3" />
-                Google Play
+              <Button asChild size="lg" variant="outline" className="w-full sm:w-auto h-14 md:h-16 px-8 md:px-10 border-white/40 text-white hover:bg-white/10 font-bold text-lg group transition-all transform hover:scale-105 active:scale-95">
+                <Link href={playStoreLink} target="_blank" rel="noopener noreferrer">
+                  <PlayCircle className="w-6 h-6 md:w-7 md:h-7 mr-3" />
+                  Google Play
+                </Link>
               </Button>
             </div>
           </div>

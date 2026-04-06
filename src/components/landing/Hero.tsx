@@ -6,10 +6,12 @@ import { Button } from "@/components/ui/button"
 import { Rocket, Star, Users } from "lucide-react"
 import { motion } from "framer-motion"
 import Image from "next/image"
+import Link from "next/link"
 import { PlaceHolderImages } from "@/lib/placeholder-images"
 
 export function Hero() {
   const [isMounted, setIsMounted] = useState(false)
+  const playStoreLink = "https://play.google.com/store/apps/details?id=com.shakhbozbek.FoundersSchool"
 
   useEffect(() => {
     setIsMounted(true)
@@ -67,8 +69,10 @@ export function Hero() {
             transition={{ delay: 0.5 }}
             className="flex flex-wrap justify-center gap-4"
           >
-            <Button size="lg" className="rounded-full px-8 h-12 md:h-14 bg-primary hover:bg-primary/90 text-white font-bold shadow-2xl">
-              Hozir qo'shiling →
+            <Button asChild size="lg" className="rounded-full px-8 h-12 md:h-14 bg-primary hover:bg-primary/90 text-white font-bold shadow-2xl">
+              <Link href={playStoreLink} target="_blank" rel="noopener noreferrer">
+                Hozir qo'shiling →
+              </Link>
             </Button>
           </motion.div>
         </div>

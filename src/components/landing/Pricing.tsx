@@ -5,6 +5,7 @@ import { motion } from "framer-motion"
 import { Check, ShieldCheck, Zap, Crown, ArrowRight } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
+import Link from "next/link"
 
 const plans = [
   {
@@ -58,9 +59,10 @@ const plans = [
 ]
 
 export function Pricing() {
+  const playStoreLink = "https://play.google.com/store/apps/details?id=com.shakhbozbek.FoundersSchool"
+
   return (
     <section id="pricing" className="py-12 md:py-24 relative overflow-hidden bg-white dark:bg-slate-950 transition-colors duration-500">
-      {/* Background Decorative Elements */}
       <div className="absolute top-1/4 left-1/4 w-32 md:w-96 h-32 md:h-96 bg-primary/10 rounded-full blur-[80px] md:blur-[120px] -z-10" />
       <div className="absolute bottom-1/4 right-1/4 w-32 md:w-96 h-32 md:h-96 bg-accent/10 rounded-full blur-[80px] md:blur-[120px] -z-10" />
 
@@ -102,7 +104,6 @@ export function Pricing() {
                   : "bg-white dark:bg-slate-900/50 backdrop-blur-xl border border-slate-200 dark:border-white/10 text-slate-900 dark:text-white"
               )}
             >
-              {/* Badge */}
               <div className="flex justify-between items-start mb-4 md:mb-8">
                 <span className={cn(
                   "px-2.5 py-1 rounded-full text-[8px] md:text-[9px] font-black uppercase tracking-widest border",
@@ -138,6 +139,7 @@ export function Pricing() {
               </div>
 
               <Button 
+                asChild
                 size="lg" 
                 className={cn(
                   "mt-6 md:mt-10 h-11 md:h-14 rounded-full font-bold text-[10px] md:text-xs uppercase tracking-widest group shadow-xl w-full",
@@ -146,8 +148,10 @@ export function Pricing() {
                     : "bg-primary text-white hover:bg-primary/90"
                 )}
               >
-                {plan.buttonText}
-                <ArrowRight className="ml-2 w-3 h-3 md:w-4 md:h-4 transition-transform group-hover:translate-x-1" />
+                <Link href={playStoreLink} target="_blank" rel="noopener noreferrer">
+                  {plan.buttonText}
+                  <ArrowRight className="ml-2 w-3 h-3 md:w-4 md:h-4 transition-transform group-hover:translate-x-1" />
+                </Link>
               </Button>
             </motion.div>
           ))}

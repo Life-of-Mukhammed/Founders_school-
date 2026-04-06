@@ -16,6 +16,7 @@ import {
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false)
   const { theme, setTheme } = useTheme()
+  const playStoreLink = "https://play.google.com/store/apps/details?id=com.shakhbozbek.FoundersSchool"
 
   useEffect(() => {
     const handleScroll = () => {
@@ -62,9 +63,11 @@ export function Navbar() {
             {theme === "dark" ? <Sun className="h-4 w-4 md:h-5 md:w-5" /> : <Moon className="h-4 w-4 md:h-5 md:w-5" />}
           </Button>
           
-          <Button className="hidden sm:flex bg-primary hover:bg-primary/90 text-white font-bold rounded-full px-6 md:px-8 h-10 md:h-12 shadow-xl shadow-primary/20 group">
-            Download
-            <ArrowRight className="ml-2 w-4 h-4 transition-transform group-hover:translate-x-1" />
+          <Button asChild className="hidden sm:flex bg-primary hover:bg-primary/90 text-white font-bold rounded-full px-6 md:px-8 h-10 md:h-12 shadow-xl shadow-primary/20 group">
+            <Link href={playStoreLink} target="_blank" rel="noopener noreferrer">
+              Download
+              <ArrowRight className="ml-2 w-4 h-4 transition-transform group-hover:translate-x-1" />
+            </Link>
           </Button>
 
           {/* Mobile Menu Trigger */}
@@ -81,8 +84,10 @@ export function Navbar() {
                   <Link href="#features" className="hover:text-primary transition-colors">Ilova</Link>
                   <Link href="#pricing" className="hover:text-primary transition-colors">Narxlar</Link>
                   <Link href="#testimonials" className="hover:text-primary transition-colors">FAQ</Link>
-                  <Button className="bg-primary hover:bg-primary/90 text-white font-bold rounded-full h-12">
-                    Download
+                  <Button asChild className="bg-primary hover:bg-primary/90 text-white font-bold rounded-full h-12">
+                    <Link href={playStoreLink} target="_blank" rel="noopener noreferrer">
+                      Download
+                    </Link>
                   </Button>
                 </div>
               </SheetContent>
